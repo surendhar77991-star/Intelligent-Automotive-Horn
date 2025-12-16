@@ -1,0 +1,8 @@
+GPS: 12.9737, 77.5938 | Zone: Allowed | Horn Vol: 255 | Horn Dir: Front
+Distance: 113.07 cm | Ambient: 100.00 dB | Angle: -22.00Â° | GPS: 12.9737, 77.5938 | Zone: Allowed | Horn Vol: 255 | Horn Dir: Front
+Distance: 113.07 cm | Ambient: 100.00 dB | Angle: -73.00Â° | GPS: 12.9737, 77.5938 | Zone: Allowed | Horn Vol: 255 | Horn Dir: Left
+Distance: 113.07 cm | Ambient: 100.00 dB | Angle: -73.00Â° | GPS: 12.9730, 77.5938 | Zone: No-Horn | Horn Vol: 80 | Horn Dir: Left
+Distance: 113.04 cm | Ambient: 100.00 dB | Angle: -73.00Â° | GPS: 12.9730, 77.5938 | Zone: No-Horn | Horn Vol: 80 | Horn Dir: Left
+Distance: 113.07 cm | Ambient: 100.00 dB | Angle: -73.00Â° | GPS: 12.9730, 77.5938 | Zone: No-Horn | Horn Vol: 80 | Horn Dir: Left
+Distance: 113.04 cm | Ambient: 100.00 dB | Angle: -73.00Â° | GPS: 12.9730, 77.5938 | Zone: No-Horn | Horn Vol: 80 | Horn Dir: Left
+Distance: 113.07 cm | Ambient: 100.00 dB | Angle: -73.00Â° | GPS: 12.9730, 77.5938 | Zone: No-Horn | Horn Vol: 80 | Horn Dir: Left
