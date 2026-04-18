@@ -31,4 +31,4 @@ Unnecessary honking contributes significantly to urban noise pollution and drive
 
 ## Author
 Surendhar Reddy  
-ECE Graduate
+ECE UnderGraduate
